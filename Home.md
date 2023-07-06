@@ -1,5 +1,5 @@
 Welcome to the setup-new-pc wiki!
 
-## Table of Contents
+## Index
 
 - [不要な Windows サービス](../wiki/Services)
