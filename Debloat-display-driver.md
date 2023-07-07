@@ -23,7 +23,7 @@ scoop install ddu nvcleanstall
 
 ## 新しいドライバーの準備
 
-スタートメニュー、もしくはコマンドプロンプトや Powershell から nvcleanstall を起動してください
+スタートメニュー、もしくはコマンドプロンプトや PowerShell から nvcleanstall を起動してください
 
 1. 最初のページの NEXT をクリックします
 
@@ -31,7 +31,7 @@ scoop install ddu nvcleanstall
 
 3. 上から 3 つのオプション全てにチェックを入れて、NEXT をクリックします
 
-![NVCleanstall_options_clean](https://github.com/demerara151/setup-new-pc/assets/54271767/bd73d1a0-7f87-4d80-af39-ef9faaaf36c9)
+![NVCleanstall_options_clean](https://github.com/demerara151/setup-new-pc/assets/54271767/f22f8ffa-9564-42f6-bee2-93d85fe9c1c4)
 
 4. `Show in Folder` をクリックします。すると、そのフォルダーの中に入った状態でエクスプローラーが開きます。一つ上の階層に移動して、そのフォルダーをデスクトップに移動しておきます
 
@@ -51,11 +51,13 @@ PC が再起動したら、DDU を開きます。事前にタスクバーやデ�
 
 PC が再起動したら、先ほどデスクトップに配置したフォルダーを開いて、`setup.exe` を実行します
 
+![NVCleanstall_explorer_setupexe](https://github.com/demerara151/setup-new-pc/assets/54271767/d702d496-20a4-4bab-89b3-97361025cfe2)
+
 ## 補足
 
 次回の更新からは、DDU を使わず NVCleanstall だけでドライバーの更新ができます。ただし、オプションの選択画面では、上 2 つにだけチェックを入れてください
 
-![NVCleanstall_options_update](https://github.com/demerara151/setup-new-pc/assets/54271767/9b2c3865-4243-4f94-914e-2f19fc0f546b)
+![NVCleanstall_options_update](https://github.com/demerara151/setup-new-pc/assets/54271767/57599f8b-08a2-45ba-879f-883f483ecf72)
 
 最後の画面では、直接 `Install` をクリックします
 
