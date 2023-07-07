@@ -31,6 +31,8 @@ scoop install ddu nvcleanstall
 
 3. 上から 3 つのオプション全てにチェックを入れて、NEXT をクリックします
 
+![NVCleanstall_options_clean](https://github.com/demerara151/setup-new-pc/assets/54271767/bd73d1a0-7f87-4d80-af39-ef9faaaf36c9)
+
 4. `Show in Folder` をクリックします。すると、そのフォルダーの中に入った状態でエクスプローラーが開きます。一つ上の階層に移動して、そのフォルダーをデスクトップに移動しておきます
 
 ## 古いドライバーのアンインストール
@@ -51,7 +53,11 @@ PC が再起動したら、先ほどデスクトップに配置したフォル�
 
 ## 補足
 
-次回の更新からは、DDU を使わず NVCleanstall だけでドライバーの更新ができます。今回と同じ設定で、ドライバーの準備をしてそのままインストールするだけです
+次回の更新からは、DDU を使わず NVCleanstall だけでドライバーの更新ができます。ただし、オプションの選択画面では、上 2 つにだけチェックを入れてください
+
+![NVCleanstall_options_update](https://github.com/demerara151/setup-new-pc/assets/54271767/9b2c3865-4243-4f94-914e-2f19fc0f546b)
+
+最後の画面では、直接 `Install` をクリックします
 
 何か問題が起きた場合だけ、DDU を使えば大丈夫です
 
