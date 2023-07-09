@@ -53,9 +53,9 @@ Rust の拡張機能をマーケットプレイスからインストールしま
 
 ```jsonc
 "settings":
-	"[rust]": {
-		"editor.defaultFormatter": "rust-lang.rust-analyzer",
-	},
+  "[rust]": {
+    "editor.defaultFormatter": "rust-lang.rust-analyzer",
+  },
 ```
 
 ## 補足
