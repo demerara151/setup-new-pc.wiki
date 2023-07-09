@@ -1,7 +1,5 @@
 # Rust の環境構築
 
-> このページは、[wiki](https://demerara151/setup-new-pc/wiki) に移行しました。docs 内の全てのドキュメントの移行作業が完了次第削除する予定です。
-
 Windows で、VSCode を使った Rust の環境構築手順です
 
 出来る限り最小限の構成で構築します
