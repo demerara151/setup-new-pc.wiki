@@ -14,7 +14,7 @@ scoop で `rustup` をインストールします
 scoop install rustup
 ```
 
-[Microsoft C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/) にアクセスして、`Download Build Tools` をクリックします。ダウンロードフォルダにダウンロードされた実行ファイルを実行して `Visual Studio Build Tools 2022` をインストールします
+[Microsoft C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/) にアクセスして、`Download Build Tools` をクリックします。ダウンロードされたファイルを実行して `Visual Studio Build Tools 2022` をインストールします
 
 次にインストールされた `Visual Studio Installer` を起動して左上の `C/C++ desktop development` のセクションにある `MSVC Build tools` と `Windows SDK` にチェックを入れて必要なコンポーネントをインストールします
 
