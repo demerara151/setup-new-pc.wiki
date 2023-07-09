@@ -10,5 +10,5 @@ Welcome to the setup-new-pc wiki!
 
 ## プログラミング
 
-- [Python の開発環境](../wiki/dev-python)
-- [Rust の開発環境](../wiki/dev-rust)
+- [Python の開発環境](../wiki/Python-Dev)
+- [Rust の開発環境](../wiki/Rust-Dev)
