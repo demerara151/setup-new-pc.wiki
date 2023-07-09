@@ -49,7 +49,6 @@ cd my-python-project
 poetry install
 ```
 
-This command will create `.venv` folder in the project.
 このコマンドは、`.venv` フォルダーをプロジェクトの中に作成します
 
 > デフォルトでは、`~\\AppData\\Local\\Poetry` の中
