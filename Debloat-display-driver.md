@@ -1,3 +1,5 @@
+# ディスプレイドライバーの軽量化
+
 Nvidia が提供するディスプレイドライバーを完全にアンインストールし、最小限の構成でドライバーをインストールする方法
 
 ## 概要
@@ -31,7 +33,7 @@ scoop install ddu nvcleanstall
 
 3. 上から 3 つのオプション全てにチェックを入れて、NEXT をクリックします
 
-![NVCleanstall_options_clean](https://github.com/demerara151/setup-new-pc/assets/54271767/f22f8ffa-9564-42f6-bee2-93d85fe9c1c4)
+   ![NVCleanstall_options_clean](https://github.com/demerara151/setup-new-pc/assets/54271767/f22f8ffa-9564-42f6-bee2-93d85fe9c1c4)
 
 4. `Show in Folder` をクリックします。すると、そのフォルダーの中に入った状態でエクスプローラーが開きます。一つ上の階層に移動して、そのフォルダーをデスクトップに移動しておきます
 

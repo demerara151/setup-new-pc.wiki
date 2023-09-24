@@ -16,7 +16,7 @@ scoop install python poetry vscode
 
 Python のパッケージマネージャー Poetry の具体的な使い方です
 
-### 設定
+### 事前準備
 
 仮想環境用のフォルダーをどこに作成するかを設定します
 
@@ -87,7 +87,7 @@ code my-python-project
 
 Python の拡張機能をマーケットプレイスからインストールします。左側に縦に並んでるアイコンから拡張機能をクリックし、検索窓に `ms-python.python` と入力して検索してください
 
-### 設定
+### VSCode の設定
 
 設定ページを開き、ワークスペースのタブに切り替えます。右上の歯車のアイコンを押して設定ファイルを開きます
 
@@ -113,7 +113,6 @@ Python の拡張機能をマーケットプレイスからインストールし�
     "python.defaultInterpreterPath": ".venv\\Scripts\\python.exe",
     "python.formatting.blackArgs": ["--line-length=79"],
     "python.formatting.provider": "black",
-    "python.languageServer": "Pylance",
     "python.linting.enabled": true,
     "python.linting.flake8Enabled": true,
     "python.linting.lintOnSave": true,

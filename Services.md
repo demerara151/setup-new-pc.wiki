@@ -22,7 +22,7 @@ IPv4 と IPv6 の変換を構成して有効にするサービス。上記のサ
 
 UI コンポーネントにダイレクトアクセスの状態通知を提供するサービス。ダイレクトアクセスを利用していないなら無効にして構いません。組織に属していない限り使う機会はないと思います
 
--   [ダイレクトアクセス機能とは](https://learn.microsoft.com/ja-jp/windows-server/remote/remote-access/directaccess/directaccess)
+- [ダイレクトアクセス機能とは](https://learn.microsoft.com/ja-jp/windows-server/remote/remote-access/directaccess/directaccess)
 
 ## Geo Location
 
