@@ -1,6 +1,6 @@
 # Rust の環境構築
 
-Windows で、VSCode を使った Rust の環境構築手順です
+Windows で VSCode をエディターに使う場合の Rust の環境構築手順です
 
 出来る限り最小限の構成で構築します
 
@@ -14,7 +14,7 @@ scoop で `rustup` をインストールします
 scoop install rustup
 ```
 
-[Microsoft C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/) にアクセスして、`Download Build Tools` をクリックします。ダウンロードされたファイルを実行して `Visual Studio Build Tools 2022` をインストールします
+[Microsoft C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/) にアクセスして `Download Build Tools` をクリックします。ダウンロードされたファイルを実行して `Visual Studio Build Tools 2022` をインストールします
 
 次にインストールされた `Visual Studio Installer` を起動して左上の `C/C++ desktop development` のセクションにある `MSVC Build tools` と `Windows SDK` にチェックを入れて必要なコンポーネントをインストールします
 
@@ -22,7 +22,7 @@ scoop install rustup
 
 ### 新しいプロジェクトの作成
 
-ターミナルで `cargo new [プロジェクト名]` を実行します
+ターミナルで `cargo new <プロジェクト名>` を実行します
 
 ```powershell
 # 新しいプロジェクトを作成する
@@ -45,7 +45,9 @@ Rust の拡張機能をマーケットプレイスからインストールしま
 
 ### 設定
 
-設定ページを開き、ワークスペースのタブに切り替えます。右上の歯車のアイコンを押して設定ファイルを開きます
+設定ページを開いてワークスペースのタブに切り替えます
+
+右上の歯車のアイコンを押して `settings.json` を開きます
 
 > 設定ファイルは `Ctrl + ,` でも開けます
 
@@ -60,4 +62,4 @@ Rust の拡張機能をマーケットプレイスからインストールしま
 
 ## 補足
 
-依存関係は `cargo add [crate-name]` で追加できます
+依存関係は `cargo add <クレート名>` で追加できます
