@@ -1,6 +1,8 @@
 # 不要な Windows サービス
 
-個人的に不要な Windows サービスの詳細。Windows Update の度に増えたり減ったりするので気付いたら編集します。
+個人的に不要な Windows サービスの詳細。Windows Update の度に増えたり減ったりするので気付いたら編集します
+
+(Update) 2024-01-20: `WebView 2` の技術が広く使われ始めてきているため `Microsoft Edge` 関連のサービスに無効化非推奨フラッグを追加
 
 ## Fax
 
@@ -42,11 +44,15 @@ HDD を利用している人で、かつデフォルトの検索機能を多様�
 
 ## Microsoft Edge Elevation Service
 
+> 無効化非推奨
+
 Microsoft Edge のアップデートがないか常時確認するサービス。全部で 3 種類あります。詳細は不明ですが、Microsoft 製品も Edge も使わない人は無効化推奨。気を抜くとすぐ復活して常駐します
 
 File path: `C:\Program Files (x86)\Microsoft\Edge\Application\107.0.1418.26\elevation_service.exe`
 
 ## Microsoft Edge Update Service
+
+> 無効化非推奨
 
 Microsoft Edge のアップデートがないか常時確認するサービス。
 
@@ -104,4 +110,6 @@ Xbox のアプリケーションを利用してゲームをプレイするつも
 
 ## Window Insider Service
 
-Windows Insider を利用していない場合のみ無効化可能。現在、Windows 11 でのみインサイダーへの参加が可能。無効化非推奨
+> 無効化非推奨
+
+Windows Insider を利用していない場合のみ無効化可能。現在、Windows 11 でのみインサイダーへの参加が可能
